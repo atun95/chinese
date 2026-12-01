@@ -697,7 +697,7 @@ elif mode == "📝 Bài Tập Trắc Nghiệm":
     hsk1_quiz.show_hsk1_consolidated_quiz(save_progress, save_score_row_hsk1_consolidated, load_all_scores_hsk1_consolidated, quiz_pick=quiz_pick)
 
 elif mode == "📄 Đề thi thử HSK 1":
-    exam_pick = st.sidebar.radio("Chọn đề:", ["Đề 1", "Đề 2", "Đề 3", "Bảng điểm"])
+    exam_pick = st.sidebar.selectbox("Chọn đề:", hsk1_sample_exam.exam_choices())
     hsk1_sample_exam.show_exam(exam_pick)
 
 elif menu == "Bài 1 - Bảng tổng hợp Thanh mẫu & Vận mẫu":

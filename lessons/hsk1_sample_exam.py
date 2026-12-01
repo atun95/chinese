@@ -1,4 +1,5 @@
-"""Đề thi thử HSK 1. Hỗ trợ Đề 1 (mẫu H10000) và Đề 2 (mẫu H11334)."""
+"""Đề thi thử HSK 1. Đề 1–2 là đề mẫu, Đề 3 trở đi lấy từ bộ đề đã trích."""
+import json
 from pathlib import Path
 
 import streamlit as st
@@ -7,6 +8,45 @@ import supabase_client
 from ui_utils import render_lesson_intro
 
 _ASSET_BASE = Path(__file__).resolve().parent.parent / "assets"
+_ANSWERS_PATH = Path(__file__).resolve().parent / "hsk1_mock_answers.json"
+
+_STANDARD_PARTS = [
+    ("listen", "Nghe · Phần 1", "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.", "page_02.png", range(1, 6), ["√", "×"]),
+    ("listen", "Nghe · Phần 2", "Câu 6–10. Nghe và chọn tranh A, B hoặc C.", "page_03.png", range(6, 9), ["A", "B", "C"]),
+    ("listen", "Nghe · Phần 2 (tiếp)", "Câu 9–10.", "page_04.png", range(9, 11), ["A", "B", "C"]),
+    ("listen", "Nghe · Phần 3", "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.", "page_05.png", range(11, 16), list("ABCDEF")),
+    ("listen", "Nghe · Phần 4", "Câu 16–20. Nghe đoạn và câu hỏi, chọn A, B hoặc C.", "page_06.png", range(16, 21), ["A", "B", "C"]),
+    ("read", "Đọc · Phần 1", "Câu 21–25. Nhìn tranh và chữ, chọn đúng hoặc sai.", "page_07.png", range(21, 26), ["√", "×"]),
+    ("read", "Đọc · Phần 2", "Câu 26–30. Đọc câu, chọn tranh A–F.", "page_08.png", range(26, 31), list("ABCDEF")),
+    ("read", "Đọc · Phần 3", "Câu 31–35. Ghép câu hỏi với câu trả lời A–F.", "page_09.png", range(31, 36), list("ABCDEF")),
+    ("read", "Đọc · Phần 4", "Câu 36–40. Chọn từ A–F điền vào chỗ trống.", "page_10.png", range(36, 41), list("ABCDEF")),
+]
+
+
+def _extra_exams():
+    if not _ANSWERS_PATH.exists():
+        return {}
+    items = json.loads(_ANSWERS_PATH.read_text(encoding="utf-8"))
+    exams = {}
+    for offset, item in enumerate(items, start=3):
+        code = item["code"]
+        label = f"Đề {offset}"
+        folder = _ASSET_BASE / code.lower()
+        exams[label] = {
+            "code": code,
+            "title": f"{label} ({code})",
+            "asset_dir": folder,
+            "audio": folder / f"{code}.mp3",
+            "prefix": f"d{offset}",
+            "answers": {int(k): v for k, v in item["answers"].items()},
+            "parts": _STANDARD_PARTS,
+        }
+    return exams
+
+
+def exam_choices():
+    return list(EXAMS.keys()) + ["Bảng điểm"]
+
 
 EXAMS = {
     "Đề 1": {
@@ -53,19 +93,11 @@ EXAMS = {
             31: "D", 32: "E", 33: "C", 34: "B", 35: "A",
             36: "E", 37: "B", 38: "F", 39: "C", 40: "A",
         },
-        "parts": [
-            ("listen", "Nghe · Phần 1", "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.", "page_02.png", range(1, 6), ["√", "×"]),
-            ("listen", "Nghe · Phần 2", "Câu 6–10. Nghe và chọn tranh A, B hoặc C.", "page_03.png", range(6, 9), ["A", "B", "C"]),
-            ("listen", "Nghe · Phần 2 (tiếp)", "Câu 9–10.", "page_04.png", range(9, 11), ["A", "B", "C"]),
-            ("listen", "Nghe · Phần 3", "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.", "page_05.png", range(11, 16), list("ABCDEF")),
-            ("listen", "Nghe · Phần 4", "Câu 16–20. Nghe đoạn và câu hỏi, chọn A, B hoặc C.", "page_06.png", range(16, 21), ["A", "B", "C"]),
-            ("read", "Đọc · Phần 1", "Câu 21–25. Nhìn tranh và chữ, chọn đúng hoặc sai.", "page_07.png", range(21, 26), ["√", "×"]),
-            ("read", "Đọc · Phần 2", "Câu 26–30. Đọc câu, chọn tranh A–F.", "page_08.png", range(26, 31), list("ABCDEF")),
-            ("read", "Đọc · Phần 3", "Câu 31–35. Ghép câu hỏi với câu trả lời A–F.", "page_09.png", range(31, 36), list("ABCDEF")),
-            ("read", "Đọc · Phần 4", "Câu 36–40. Chọn từ A–F điền vào chỗ trống.", "page_10.png", range(36, 41), list("ABCDEF")),
-        ]
+        "parts": _STANDARD_PARTS,
     }
 }
+
+EXAMS.update(_extra_exams())
 
 
 def _page(exam_cfg, name):
