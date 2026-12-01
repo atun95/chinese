@@ -45,7 +45,7 @@ def _extra_exams():
 
 
 def exam_choices():
-    return list(EXAMS.keys()) + ["Bảng điểm"]
+    return list(EXAMS.keys())
 
 
 EXAMS = {

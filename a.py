@@ -697,8 +697,16 @@ elif mode == "📝 Bài Tập Trắc Nghiệm":
     hsk1_quiz.show_hsk1_consolidated_quiz(save_progress, save_score_row_hsk1_consolidated, load_all_scores_hsk1_consolidated, quiz_pick=quiz_pick)
 
 elif mode == "📄 Đề thi thử HSK 1":
-    exam_pick = st.sidebar.selectbox("Chọn đề:", hsk1_sample_exam.exam_choices())
-    hsk1_sample_exam.show_exam(exam_pick)
+    exam_pick = st.sidebar.selectbox("Chọn đề:", hsk1_sample_exam.exam_choices(), key="hsk1_mock_exam_pick")
+    if st.session_state.get("hsk1_mock_exam_seen") != exam_pick:
+        st.session_state.hsk1_mock_exam_seen = exam_pick
+        st.session_state.hsk1_mock_show_scores = False
+    if st.sidebar.button("🏆 Bảng điểm", width="stretch", key="hsk1_mock_scores_btn"):
+        st.session_state.hsk1_mock_show_scores = True
+    if st.session_state.get("hsk1_mock_show_scores"):
+        hsk1_sample_exam.show_exam("Bảng điểm")
+    else:
+        hsk1_sample_exam.show_exam(exam_pick)
 
 elif menu == "Bài 1 - Bảng tổng hợp Thanh mẫu & Vận mẫu":
     lesson1.show_lesson1_summary_table()
