@@ -1,0 +1,4295 @@
+[
+ {
+  "code": "H20000",
+  "answers": {
+   "1": "√",
+   "2": "×",
+   "3": "√",
+   "4": "×",
+   "5": "√",
+   "6": "×",
+   "7": "×",
+   "8": "×",
+   "9": "√",
+   "10": "√",
+   "11": "F",
+   "12": "A",
+   "13": "B",
+   "14": "E",
+   "15": "C",
+   "16": "D",
+   "17": "A",
+   "18": "E",
+   "19": "C",
+   "20": "B",
+   "21": "A",
+   "22": "B",
+   "23": "C",
+   "24": "A",
+   "25": "B",
+   "26": "A",
+   "27": "B",
+   "28": "A",
+   "29": "C",
+   "30": "C",
+   "31": "C",
+   "32": "A",
+   "33": "B",
+   "34": "C",
+   "35": "B",
+   "36": "B",
+   "37": "E",
+   "38": "A",
+   "39": "F",
+   "40": "C",
+   "41": "F",
+   "42": "A",
+   "43": "C",
+   "44": "D",
+   "45": "B",
+   "46": "√",
+   "47": "√",
+   "48": "×",
+   "49": "×",
+   "50": "×",
+   "51": "D",
+   "52": "B",
+   "53": "F",
+   "54": "C",
+   "55": "A",
+   "56": "C",
+   "57": "B",
+   "58": "E",
+   "59": "A",
+   "60": "D"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H20901",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "×",
+   "5": "√",
+   "6": "√",
+   "7": "×",
+   "8": "√",
+   "9": "×",
+   "10": "√",
+   "11": "F",
+   "12": "A",
+   "13": "C",
+   "14": "E",
+   "15": "B",
+   "16": "B",
+   "17": "E",
+   "18": "C",
+   "19": "A",
+   "20": "D",
+   "21": "C",
+   "22": "B",
+   "23": "A",
+   "24": "C",
+   "25": "A",
+   "26": "A",
+   "27": "B",
+   "28": "B",
+   "29": "C",
+   "30": "C",
+   "31": "A",
+   "32": "A",
+   "33": "B",
+   "34": "B",
+   "35": "C",
+   "36": "F",
+   "37": "E",
+   "38": "C",
+   "39": "B",
+   "40": "A",
+   "41": "D",
+   "42": "B",
+   "43": "A",
+   "44": "C",
+   "45": "F",
+   "46": "√",
+   "47": "×",
+   "48": "×",
+   "49": "√",
+   "50": "×",
+   "51": "C",
+   "52": "B",
+   "53": "F",
+   "54": "A",
+   "55": "D",
+   "56": "D",
+   "57": "C",
+   "58": "E",
+   "59": "B",
+   "60": "A"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     48,
+     49,
+     50
+    ],
+    "image": "page_14.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54
+    ],
+    "image": "page_15.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     55
+    ],
+    "image": "page_16.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59
+    ],
+    "image": "page_17.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     60
+    ],
+    "image": "page_18.png"
+   }
+  ]
+ },
+ {
+  "code": "H20902",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "√",
+   "5": "√",
+   "6": "√",
+   "7": "×",
+   "8": "×",
+   "9": "√",
+   "10": "×",
+   "11": "C",
+   "12": "B",
+   "13": "F",
+   "14": "A",
+   "15": "E",
+   "16": "E",
+   "17": "D",
+   "18": "B",
+   "19": "C",
+   "20": "A",
+   "21": "C",
+   "22": "A",
+   "23": "B",
+   "24": "B",
+   "25": "B",
+   "26": "A",
+   "27": "A",
+   "28": "B",
+   "29": "B",
+   "30": "C",
+   "31": "A",
+   "32": "C",
+   "33": "C",
+   "34": "C",
+   "35": "A",
+   "36": "E",
+   "37": "A",
+   "38": "F",
+   "39": "C",
+   "40": "B",
+   "41": "D",
+   "42": "F",
+   "43": "B",
+   "44": "C",
+   "45": "A",
+   "46": "√",
+   "47": "×",
+   "48": "×",
+   "49": "√",
+   "50": "×",
+   "51": "D",
+   "52": "A",
+   "53": "B",
+   "54": "F",
+   "55": "C",
+   "56": "B",
+   "57": "E",
+   "58": "C",
+   "59": "D",
+   "60": "A"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     45
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     48,
+     49,
+     50
+    ],
+    "image": "page_14.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53
+    ],
+    "image": "page_16.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     54,
+     55
+    ],
+    "image": "page_17.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_18.png"
+   }
+  ]
+ },
+ {
+  "code": "H21003",
+  "answers": {
+   "1": "√",
+   "2": "×",
+   "3": "√",
+   "4": "√",
+   "5": "√",
+   "6": "×",
+   "7": "×",
+   "8": "√",
+   "9": "×",
+   "10": "×",
+   "11": "A",
+   "12": "E",
+   "13": "F",
+   "14": "B",
+   "15": "C",
+   "16": "A",
+   "17": "E",
+   "18": "D",
+   "19": "C",
+   "20": "B",
+   "21": "B",
+   "22": "A",
+   "23": "B",
+   "24": "B",
+   "25": "C",
+   "26": "A",
+   "27": "C",
+   "28": "A",
+   "29": "B",
+   "30": "C",
+   "31": "C",
+   "32": "A",
+   "33": "B",
+   "34": "C",
+   "35": "A",
+   "36": "F",
+   "37": "C",
+   "38": "B",
+   "39": "E",
+   "40": "A",
+   "41": "F",
+   "42": "C",
+   "43": "A",
+   "44": "D",
+   "45": "B",
+   "46": "√",
+   "47": "×",
+   "48": "√",
+   "49": "×",
+   "50": "×",
+   "51": "F",
+   "52": "D",
+   "53": "C",
+   "54": "A",
+   "55": "B",
+   "56": "E",
+   "57": "C",
+   "58": "D",
+   "59": "A",
+   "60": "B"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     48,
+     49,
+     50
+    ],
+    "image": "page_14.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_16.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59
+    ],
+    "image": "page_18.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     60
+    ],
+    "image": "page_19.png"
+   }
+  ]
+ },
+ {
+  "code": "H21004",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "√",
+   "5": "×",
+   "6": "×",
+   "7": "×",
+   "8": "√",
+   "9": "√",
+   "10": "√",
+   "11": "B",
+   "12": "E",
+   "13": "A",
+   "14": "F",
+   "15": "C",
+   "16": "B",
+   "17": "E",
+   "18": "D",
+   "19": "C",
+   "20": "A",
+   "21": "A",
+   "22": "B",
+   "23": "B",
+   "24": "C",
+   "25": "C",
+   "26": "A",
+   "27": "A",
+   "28": "C",
+   "29": "B",
+   "30": "C",
+   "31": "B",
+   "32": "A",
+   "33": "B",
+   "34": "A",
+   "35": "C",
+   "36": "E",
+   "37": "A",
+   "38": "B",
+   "39": "F",
+   "40": "C",
+   "41": "D",
+   "42": "B",
+   "43": "F",
+   "44": "C",
+   "45": "A",
+   "46": "√",
+   "47": "×",
+   "48": "√",
+   "49": "×",
+   "50": "√",
+   "51": "A",
+   "52": "D",
+   "53": "B",
+   "54": "C",
+   "55": "F",
+   "56": "A",
+   "57": "D",
+   "58": "B",
+   "59": "C",
+   "60": "E"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     48,
+     49,
+     50
+    ],
+    "image": "page_14.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54
+    ],
+    "image": "page_16.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     55
+    ],
+    "image": "page_17.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59
+    ],
+    "image": "page_18.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     60
+    ],
+    "image": "page_19.png"
+   }
+  ]
+ },
+ {
+  "code": "H21005",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "√",
+   "4": "√",
+   "5": "×",
+   "6": "×",
+   "7": "√",
+   "8": "×",
+   "9": "×",
+   "10": "√",
+   "11": "F",
+   "12": "C",
+   "13": "E",
+   "14": "B",
+   "15": "A",
+   "16": "B",
+   "17": "A",
+   "18": "D",
+   "19": "C",
+   "20": "E",
+   "21": "A",
+   "22": "C",
+   "23": "A",
+   "24": "B",
+   "25": "C",
+   "26": "B",
+   "27": "A",
+   "28": "C",
+   "29": "B",
+   "30": "C",
+   "31": "B",
+   "32": "A",
+   "33": "C",
+   "34": "A",
+   "35": "B",
+   "36": "C",
+   "37": "E",
+   "38": "B",
+   "39": "A",
+   "40": "F",
+   "41": "D",
+   "42": "F",
+   "43": "B",
+   "44": "C",
+   "45": "A",
+   "46": "×",
+   "47": "×",
+   "48": "√",
+   "49": "×",
+   "50": "√",
+   "51": "B",
+   "52": "A",
+   "53": "C",
+   "54": "D",
+   "55": "F",
+   "56": "A",
+   "57": "B",
+   "58": "D",
+   "59": "E",
+   "60": "C"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_13.png"
+   }
+  ]
+ },
+ {
+  "code": "H21006",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "√",
+   "4": "×",
+   "5": "×",
+   "6": "×",
+   "7": "×",
+   "8": "√",
+   "9": "√",
+   "10": "√",
+   "11": "B",
+   "12": "A",
+   "13": "E",
+   "14": "F",
+   "15": "C",
+   "16": "A",
+   "17": "B",
+   "18": "E",
+   "19": "D",
+   "20": "C",
+   "21": "C",
+   "22": "A",
+   "23": "B",
+   "24": "C",
+   "25": "B",
+   "26": "A",
+   "27": "C",
+   "28": "C",
+   "29": "A",
+   "30": "B",
+   "31": "B",
+   "32": "A",
+   "33": "B",
+   "34": "A",
+   "35": "C",
+   "36": "E",
+   "37": "B",
+   "38": "C",
+   "39": "F",
+   "40": "A",
+   "41": "B",
+   "42": "F",
+   "43": "D",
+   "44": "A",
+   "45": "C",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "×",
+   "50": "√",
+   "51": "D",
+   "52": "C",
+   "53": "A",
+   "54": "F",
+   "55": "B",
+   "56": "E",
+   "57": "A",
+   "58": "C",
+   "59": "D",
+   "60": "B"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_13.png"
+   }
+  ]
+ },
+ {
+  "code": "H21007",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "×",
+   "5": "×",
+   "6": "√",
+   "7": "√",
+   "8": "×",
+   "9": "√",
+   "10": "√",
+   "11": "B",
+   "12": "A",
+   "13": "F",
+   "14": "C",
+   "15": "E",
+   "16": "C",
+   "17": "A",
+   "18": "B",
+   "19": "E",
+   "20": "D",
+   "21": "A",
+   "22": "C",
+   "23": "C",
+   "24": "B",
+   "25": "B",
+   "26": "A",
+   "27": "B",
+   "28": "C",
+   "29": "C",
+   "30": "A",
+   "31": "A",
+   "32": "B",
+   "33": "C",
+   "34": "B",
+   "35": "A",
+   "36": "C",
+   "37": "A",
+   "38": "F",
+   "39": "B",
+   "40": "E",
+   "41": "A",
+   "42": "B",
+   "43": "D",
+   "44": "F",
+   "45": "C",
+   "46": "√",
+   "47": "√",
+   "48": "×",
+   "49": "×",
+   "50": "√",
+   "51": "C",
+   "52": "B",
+   "53": "A",
+   "54": "D",
+   "55": "F",
+   "56": "C",
+   "57": "E",
+   "58": "B",
+   "59": "A",
+   "60": "D"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21009",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "√",
+   "5": "×",
+   "6": "×",
+   "7": "√",
+   "8": "√",
+   "9": "√",
+   "10": "×",
+   "11": "A",
+   "12": "F",
+   "13": "C",
+   "14": "E",
+   "15": "B",
+   "16": "C",
+   "17": "B",
+   "18": "D",
+   "19": "A",
+   "20": "E",
+   "21": "A",
+   "22": "A",
+   "23": "A",
+   "24": "B",
+   "25": "C",
+   "26": "C",
+   "27": "A",
+   "28": "C",
+   "29": "B",
+   "30": "B",
+   "31": "A",
+   "32": "C",
+   "33": "B",
+   "34": "B",
+   "35": "C",
+   "36": "C",
+   "37": "E",
+   "38": "F",
+   "39": "B",
+   "40": "A",
+   "41": "C",
+   "42": "B",
+   "43": "F",
+   "44": "D",
+   "45": "A",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "√",
+   "50": "√",
+   "51": "D",
+   "52": "C",
+   "53": "B",
+   "54": "A",
+   "55": "F",
+   "56": "C",
+   "57": "B",
+   "58": "D",
+   "59": "E",
+   "60": "A"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21112",
+  "answers": {
+   "1": "√",
+   "2": "×",
+   "3": "√",
+   "4": "√",
+   "5": "×",
+   "6": "√",
+   "7": "×",
+   "8": "×",
+   "9": "√",
+   "10": "×",
+   "11": "A",
+   "12": "F",
+   "13": "B",
+   "14": "C",
+   "15": "E",
+   "16": "A",
+   "17": "B",
+   "18": "C",
+   "19": "D",
+   "20": "E",
+   "21": "B",
+   "22": "C",
+   "23": "B",
+   "24": "A",
+   "25": "B",
+   "26": "B",
+   "27": "C",
+   "28": "A",
+   "29": "A",
+   "30": "A",
+   "31": "C",
+   "32": "B",
+   "33": "C",
+   "34": "A",
+   "35": "C",
+   "36": "C",
+   "37": "E",
+   "38": "A",
+   "39": "B",
+   "40": "F",
+   "41": "F",
+   "42": "C",
+   "43": "B",
+   "44": "A",
+   "45": "D",
+   "46": "√",
+   "47": "×",
+   "48": "√",
+   "49": "×",
+   "50": "√",
+   "51": "C",
+   "52": "D",
+   "53": "F",
+   "54": "B",
+   "55": "A",
+   "56": "A",
+   "57": "D",
+   "58": "C",
+   "59": "B",
+   "60": "E"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21113",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "×",
+   "5": "√",
+   "6": "×",
+   "7": "√",
+   "8": "×",
+   "9": "√",
+   "10": "√",
+   "11": "B",
+   "12": "C",
+   "13": "A",
+   "14": "F",
+   "15": "E",
+   "16": "D",
+   "17": "E",
+   "18": "A",
+   "19": "C",
+   "20": "B",
+   "21": "B",
+   "22": "B",
+   "23": "C",
+   "24": "A",
+   "25": "A",
+   "26": "C",
+   "27": "B",
+   "28": "A",
+   "29": "A",
+   "30": "C",
+   "31": "C",
+   "32": "B",
+   "33": "C",
+   "34": "B",
+   "35": "A",
+   "36": "E",
+   "37": "A",
+   "38": "F",
+   "39": "C",
+   "40": "B",
+   "41": "D",
+   "42": "A",
+   "43": "C",
+   "44": "B",
+   "45": "F",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "√",
+   "50": "√",
+   "51": "F",
+   "52": "B",
+   "53": "D",
+   "54": "C",
+   "55": "A",
+   "56": "D",
+   "57": "C",
+   "58": "E",
+   "59": "A",
+   "60": "B"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_08.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21220",
+  "answers": {
+   "1": "×",
+   "2": "√",
+   "3": "×",
+   "4": "√",
+   "5": "√",
+   "6": "×",
+   "7": "×",
+   "8": "×",
+   "9": "√",
+   "10": "√",
+   "11": "F",
+   "12": "B",
+   "13": "E",
+   "14": "A",
+   "15": "C",
+   "16": "B",
+   "17": "E",
+   "18": "C",
+   "19": "A",
+   "20": "D",
+   "21": "A",
+   "22": "B",
+   "23": "C",
+   "24": "B",
+   "25": "A",
+   "26": "C",
+   "27": "A",
+   "28": "C",
+   "29": "A",
+   "30": "B",
+   "31": "C",
+   "32": "B",
+   "33": "A",
+   "34": "C",
+   "35": "B",
+   "36": "A",
+   "37": "B",
+   "38": "F",
+   "39": "C",
+   "40": "E",
+   "41": "F",
+   "42": "D",
+   "43": "A",
+   "44": "C",
+   "45": "B",
+   "46": "×",
+   "47": "×",
+   "48": "√",
+   "49": "√",
+   "50": "√",
+   "51": "B",
+   "52": "C",
+   "53": "F",
+   "54": "A",
+   "55": "D",
+   "56": "A",
+   "57": "D",
+   "58": "C",
+   "59": "E",
+   "60": "B"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21221",
+  "answers": {
+   "1": "×",
+   "2": "×",
+   "3": "√",
+   "4": "×",
+   "5": "×",
+   "6": "√",
+   "7": "√",
+   "8": "×",
+   "9": "√",
+   "10": "√",
+   "11": "F",
+   "12": "C",
+   "13": "A",
+   "14": "B",
+   "15": "E",
+   "16": "B",
+   "17": "A",
+   "18": "E",
+   "19": "D",
+   "20": "C",
+   "21": "C",
+   "22": "A",
+   "23": "A",
+   "24": "B",
+   "25": "C",
+   "26": "C",
+   "27": "B",
+   "28": "C",
+   "29": "B",
+   "30": "A",
+   "31": "C",
+   "32": "B",
+   "33": "A",
+   "34": "A",
+   "35": "B",
+   "36": "C",
+   "37": "E",
+   "38": "B",
+   "39": "A",
+   "40": "F",
+   "41": "C",
+   "42": "A",
+   "43": "F",
+   "44": "B",
+   "45": "D",
+   "46": "√",
+   "47": "×",
+   "48": "√",
+   "49": "√",
+   "50": "×",
+   "51": "A",
+   "52": "D",
+   "53": "F",
+   "54": "B",
+   "55": "C",
+   "56": "B",
+   "57": "E",
+   "58": "A",
+   "59": "D",
+   "60": "C"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21222",
+  "answers": {
+   "1": "×",
+   "2": "×",
+   "3": "√",
+   "4": "√",
+   "5": "√",
+   "6": "×",
+   "7": "√",
+   "8": "√",
+   "9": "×",
+   "10": "×",
+   "11": "A",
+   "12": "B",
+   "13": "E",
+   "14": "F",
+   "15": "C",
+   "16": "E",
+   "17": "D",
+   "18": "A",
+   "19": "C",
+   "20": "B",
+   "21": "B",
+   "22": "B",
+   "23": "C",
+   "24": "A",
+   "25": "C",
+   "26": "B",
+   "27": "A",
+   "28": "B",
+   "29": "C",
+   "30": "A",
+   "31": "A",
+   "32": "C",
+   "33": "C",
+   "34": "B",
+   "35": "A",
+   "36": "E",
+   "37": "A",
+   "38": "C",
+   "39": "F",
+   "40": "B",
+   "41": "B",
+   "42": "F",
+   "43": "C",
+   "44": "D",
+   "45": "A",
+   "46": "×",
+   "47": "√",
+   "48": "√",
+   "49": "×",
+   "50": "×",
+   "51": "A",
+   "52": "F",
+   "53": "D",
+   "54": "C",
+   "55": "B",
+   "56": "D",
+   "57": "B",
+   "58": "C",
+   "59": "E",
+   "60": "A"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21223",
+  "answers": {
+   "1": "×",
+   "2": "×",
+   "3": "√",
+   "4": "√",
+   "5": "×",
+   "6": "√",
+   "7": "×",
+   "8": "×",
+   "9": "√",
+   "10": "√",
+   "11": "E",
+   "12": "F",
+   "13": "B",
+   "14": "C",
+   "15": "A",
+   "16": "B",
+   "17": "E",
+   "18": "A",
+   "19": "C",
+   "20": "D",
+   "21": "A",
+   "22": "C",
+   "23": "A",
+   "24": "B",
+   "25": "A",
+   "26": "B",
+   "27": "C",
+   "28": "C",
+   "29": "C",
+   "30": "A",
+   "31": "C",
+   "32": "B",
+   "33": "A",
+   "34": "B",
+   "35": "B",
+   "36": "E",
+   "37": "F",
+   "38": "C",
+   "39": "B",
+   "40": "A",
+   "41": "A",
+   "42": "C",
+   "43": "F",
+   "44": "D",
+   "45": "B",
+   "46": "×",
+   "47": "√",
+   "48": "√",
+   "49": "×",
+   "50": "√",
+   "51": "B",
+   "52": "D",
+   "53": "C",
+   "54": "F",
+   "55": "A",
+   "56": "A",
+   "57": "D",
+   "58": "B",
+   "59": "C",
+   "60": "E"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21329",
+  "answers": {
+   "1": "√",
+   "2": "√",
+   "3": "×",
+   "4": "√",
+   "5": "×",
+   "6": "√",
+   "7": "×",
+   "8": "√",
+   "9": "×",
+   "10": "×",
+   "11": "A",
+   "12": "B",
+   "13": "F",
+   "14": "C",
+   "15": "E",
+   "16": "A",
+   "17": "D",
+   "18": "B",
+   "19": "E",
+   "20": "C",
+   "21": "C",
+   "22": "B",
+   "23": "A",
+   "24": "A",
+   "25": "B",
+   "26": "C",
+   "27": "B",
+   "28": "C",
+   "29": "B",
+   "30": "A",
+   "31": "C",
+   "32": "C",
+   "33": "B",
+   "34": "A",
+   "35": "A",
+   "36": "A",
+   "37": "F",
+   "38": "E",
+   "39": "C",
+   "40": "B",
+   "41": "A",
+   "42": "B",
+   "43": "F",
+   "44": "C",
+   "45": "D",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "√",
+   "50": "×",
+   "51": "D",
+   "52": "C",
+   "53": "F",
+   "54": "A",
+   "55": "B",
+   "56": "E",
+   "57": "A",
+   "58": "D",
+   "59": "C",
+   "60": "B"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21330",
+  "answers": {
+   "1": "√",
+   "2": "√",
+   "3": "×",
+   "4": "√",
+   "5": "×",
+   "6": "×",
+   "7": "√",
+   "8": "×",
+   "9": "√",
+   "10": "×",
+   "11": "F",
+   "12": "A",
+   "13": "C",
+   "14": "B",
+   "15": "E",
+   "16": "A",
+   "17": "D",
+   "18": "C",
+   "19": "E",
+   "20": "B",
+   "21": "A",
+   "22": "C",
+   "23": "B",
+   "24": "B",
+   "25": "C",
+   "26": "B",
+   "27": "B",
+   "28": "A",
+   "29": "C",
+   "30": "A",
+   "31": "C",
+   "32": "A",
+   "33": "B",
+   "34": "C",
+   "35": "A",
+   "36": "C",
+   "37": "A",
+   "38": "E",
+   "39": "F",
+   "40": "B",
+   "41": "F",
+   "42": "A",
+   "43": "B",
+   "44": "D",
+   "45": "C",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "×",
+   "50": "√",
+   "51": "D",
+   "52": "A",
+   "53": "B",
+   "54": "F",
+   "55": "C",
+   "56": "A",
+   "57": "C",
+   "58": "D",
+   "59": "B",
+   "60": "E"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21331",
+  "answers": {
+   "1": "×",
+   "2": "×",
+   "3": "√",
+   "4": "√",
+   "5": "×",
+   "6": "×",
+   "7": "×",
+   "8": "√",
+   "9": "√",
+   "10": "√",
+   "11": "C",
+   "12": "B",
+   "13": "E",
+   "14": "A",
+   "15": "F",
+   "16": "D",
+   "17": "B",
+   "18": "A",
+   "19": "C",
+   "20": "E",
+   "21": "B",
+   "22": "C",
+   "23": "B",
+   "24": "B",
+   "25": "A",
+   "26": "A",
+   "27": "B",
+   "28": "C",
+   "29": "A",
+   "30": "C",
+   "31": "C",
+   "32": "C",
+   "33": "A",
+   "34": "B",
+   "35": "A",
+   "36": "A",
+   "37": "B",
+   "38": "E",
+   "39": "C",
+   "40": "F",
+   "41": "B",
+   "42": "C",
+   "43": "D",
+   "44": "F",
+   "45": "A",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "√",
+   "50": "×",
+   "51": "D",
+   "52": "C",
+   "53": "B",
+   "54": "A",
+   "55": "F",
+   "56": "D",
+   "57": "B",
+   "58": "E",
+   "59": "A",
+   "60": "C"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ },
+ {
+  "code": "H21334",
+  "answers": {
+   "1": "×",
+   "2": "×",
+   "3": "√",
+   "4": "×",
+   "5": "√",
+   "6": "√",
+   "7": "√",
+   "8": "×",
+   "9": "×",
+   "10": "√",
+   "11": "B",
+   "12": "C",
+   "13": "F",
+   "14": "A",
+   "15": "E",
+   "16": "E",
+   "17": "A",
+   "18": "B",
+   "19": "D",
+   "20": "C",
+   "21": "A",
+   "22": "C",
+   "23": "B",
+   "24": "C",
+   "25": "A",
+   "26": "A",
+   "27": "B",
+   "28": "C",
+   "29": "B",
+   "30": "A",
+   "31": "B",
+   "32": "C",
+   "33": "A",
+   "34": "B",
+   "35": "C",
+   "36": "C",
+   "37": "E",
+   "38": "F",
+   "39": "B",
+   "40": "A",
+   "41": "D",
+   "42": "C",
+   "43": "A",
+   "44": "F",
+   "45": "B",
+   "46": "×",
+   "47": "√",
+   "48": "×",
+   "49": "√",
+   "50": "×",
+   "51": "C",
+   "52": "A",
+   "53": "B",
+   "54": "F",
+   "55": "D",
+   "56": "C",
+   "57": "B",
+   "58": "D",
+   "59": "E",
+   "60": "A"
+  },
+  "parts": [
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1",
+    "caption": "Câu 1–5. Nghe và nhìn tranh, chọn đúng hoặc sai.",
+    "questions": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "image": "page_02.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 1 (tiếp)",
+    "caption": "Câu 6–10.",
+    "questions": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "image": "page_03.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2",
+    "caption": "Câu 11–15. Nghe hội thoại, chọn tranh A–F. Một tranh không dùng.",
+    "questions": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "image": "page_04.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 2 (tiếp)",
+    "caption": "Câu 16–20. Chọn tranh A–E.",
+    "questions": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "image": "page_05.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 3",
+    "caption": "Câu 21–30. Nghe hội thoại và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "image": "page_06.png"
+   },
+   {
+    "kind": "listen",
+    "title": "Nghe · Phần 4",
+    "caption": "Câu 31–35. Nghe đoạn và câu hỏi, chọn A, B hoặc C.",
+    "questions": [
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "image": "page_07.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 1",
+    "caption": "Câu 36–40. Đọc câu, chọn tranh A–F.",
+    "questions": [
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "image": "page_09.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 2",
+    "caption": "Câu 41–45. Chọn từ A–F điền vào chỗ trống.",
+    "questions": [
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "image": "page_10.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     46,
+     47,
+     48
+    ],
+    "image": "page_11.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 3",
+    "caption": "Câu 46–50. Đọc và chọn đúng hoặc sai.",
+    "questions": [
+     49,
+     50
+    ],
+    "image": "page_12.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4",
+    "caption": "Câu 51–55. Ghép câu với câu trả lời A–F.",
+    "questions": [
+     51,
+     52,
+     53,
+     54,
+     55
+    ],
+    "image": "page_13.png"
+   },
+   {
+    "kind": "read",
+    "title": "Đọc · Phần 4 (tiếp)",
+    "caption": "Câu 56–60. Ghép câu với câu trả lời A–E.",
+    "questions": [
+     56,
+     57,
+     58,
+     59,
+     60
+    ],
+    "image": "page_14.png"
+   }
+  ]
+ }
+]

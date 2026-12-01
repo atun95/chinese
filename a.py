@@ -50,6 +50,7 @@ import lessons.lesson9 as lesson9
 import lessons.lesson10 as lesson10
 import lessons.hsk1_quiz as hsk1_quiz
 import lessons.hsk1_sample_exam as hsk1_sample_exam
+import lessons.hsk2_sample_exam as hsk2_sample_exam
 import supabase_client
 import lessons.hsk1_quizzes_data as hsk1_quizzes_data
 
@@ -77,6 +78,11 @@ except Exception as e:
 
 try:
     importlib.reload(hsk1_sample_exam)
+except Exception as e:
+    pass
+
+try:
+    importlib.reload(hsk2_sample_exam)
 except Exception as e:
     pass
 
@@ -577,6 +583,7 @@ mode = st.sidebar.selectbox("Khu vực học tập:", [
     "🗣️ Thực hành trên lớp",
     "📝 Bài Tập Trắc Nghiệm",
     "📄 Đề thi thử HSK 1",
+    "📄 Đề thi thử HSK 2",
     "🏆 Flashcard Từ Vựng HSK"
 ])
 
@@ -707,6 +714,18 @@ elif mode == "📄 Đề thi thử HSK 1":
         hsk1_sample_exam.show_exam("Bảng điểm")
     else:
         hsk1_sample_exam.show_exam(exam_pick)
+
+elif mode == "📄 Đề thi thử HSK 2":
+    exam_pick = st.sidebar.selectbox("Chọn đề:", hsk2_sample_exam.exam_choices(), key="hsk2_mock_exam_pick")
+    if st.session_state.get("hsk2_mock_exam_seen") != exam_pick:
+        st.session_state.hsk2_mock_exam_seen = exam_pick
+        st.session_state.hsk2_mock_show_scores = False
+    if st.sidebar.button("🏆 Bảng điểm", width="stretch", key="hsk2_mock_scores_btn"):
+        st.session_state.hsk2_mock_show_scores = True
+    if st.session_state.get("hsk2_mock_show_scores"):
+        hsk2_sample_exam.show_exam("Bảng điểm")
+    else:
+        hsk2_sample_exam.show_exam(exam_pick)
 
 elif menu == "Bài 1 - Bảng tổng hợp Thanh mẫu & Vận mẫu":
     lesson1.show_lesson1_summary_table()

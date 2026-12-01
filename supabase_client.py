@@ -227,7 +227,7 @@ def save_hsk_exam_score(exam_label: str, student_name: str, listening: int, read
     return save_score_to_supabase(student_name, score_str)
 
 
-def load_hsk_exam_scores(limit: int = 100):
+def load_hsk_exam_scores(limit: int = 100, label_prefix: str = "Đề"):
     """Đọc các dòng điểm đề thi và tách lại thành Đề, tên, nghe, đọc, tổng."""
     client = get_supabase_client()
     if not client:
@@ -246,7 +246,7 @@ def load_hsk_exam_scores(limit: int = 100):
     for r in res.data or []:
         score = str(r.get("score") or "")
         parts = [p.strip() for p in score.split("|")]
-        if len(parts) != 4 or not parts[0].startswith("Đề"):
+        if len(parts) != 4 or not parts[0].startswith(label_prefix):
             continue
         when = r.get("created_at") or ""
         if "T" in str(when):
